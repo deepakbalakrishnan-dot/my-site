@@ -1,0 +1,55 @@
+<svg viewBox="0 0 264 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tennis Coaching logo">
+  <title>Tennis Coaching</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&amp;family=DM+Sans:wght@300;400&amp;display=swap');
+    </style>
+    <clipPath id="ball-clip">
+      <circle cx="32" cy="32" r="27"/>
+    </clipPath>
+  </defs>
+
+  <!-- ── Mark: Tennis ball ── -->
+  <!-- Base circle -->
+  <circle cx="32" cy="32" r="27" fill="#1A3828"/>
+
+  <!-- Seam arcs — clipped to circle -->
+  <g clip-path="url(#ball-clip)">
+    <!-- Top-arching seam -->
+    <path d="M 5,32 C 13,11 24,11 32,32 C 40,53 51,53 59,32"
+          stroke="#F6F1E4" stroke-width="2.8" fill="none" opacity="0.72"/>
+    <!-- Bottom-arching seam -->
+    <path d="M 5,32 C 13,53 24,53 32,32 C 40,11 51,11 59,32"
+          stroke="#F6F1E4" stroke-width="2.8" fill="none" opacity="0.72"/>
+  </g>
+
+  <!-- Subtle clay accent dot at ball center -->
+  <circle cx="32" cy="32" r="2.2" fill="#B84E2C" opacity="0.55"/>
+
+  <!-- ── Thin separator rule ── -->
+  <line x1="71" y1="14" x2="71" y2="50"
+        stroke="#B84E2C" stroke-width="1" opacity="0.22"/>
+
+  <!-- ── Wordmark ── -->
+  <!-- "Tennis" — Cormorant Garamond italic -->
+  <text
+    x="81" y="31"
+    font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif"
+    font-style="italic"
+    font-weight="600"
+    font-size="27"
+    fill="#1A3828"
+    letter-spacing="-0.01em"
+  >Tennis</text>
+
+  <!-- "COACHING" — DM Sans tracked uppercase -->
+  <text
+    x="82" y="46"
+    font-family="'DM Sans', system-ui, -apple-system, sans-serif"
+    font-weight="300"
+    font-size="10.5"
+    fill="#6B6A62"
+    letter-spacing="0.19em"
+  >COACHING</text>
+
+</svg>

@@ -1,0 +1,35 @@
+<svg viewBox="0 0 198 82" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tennis Coaching typographic logo">
+  <title>Tennis Coaching</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,700&amp;family=DM+Sans:wght@300&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- ── "Tennis" — large italic serif ── -->
+  <text
+    x="12" y="52"
+    font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif"
+    font-style="italic"
+    font-weight="700"
+    font-size="52"
+    fill="#1A3828"
+    letter-spacing="-0.02em"
+  >Tennis</text>
+
+  <!-- ── Clay rule beneath headline ── -->
+  <!-- Two-layer rule: clay base + yellow highlight -->
+  <rect x="12" y="57" width="174" height="1.5" fill="#B84E2C"/>
+  <rect x="12" y="57" width="42"  height="1.5" fill="#D4B234" opacity="0.8"/>
+
+  <!-- ── "COACHING" — tracked sans ── -->
+  <text
+    x="13" y="74"
+    font-family="'DM Sans', system-ui, -apple-system, sans-serif"
+    font-weight="300"
+    font-size="11.5"
+    fill="#B84E2C"
+    letter-spacing="0.3em"
+  >COACHING</text>
+
+</svg>

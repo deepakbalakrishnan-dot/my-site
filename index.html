@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tennis Coaching — Professional Sessions for Kids &amp; Beginners</title>
+  <meta name="description" content="Structured tennis coaching for kids aged 5 and up and adult beginners. Small groups, real progress, one trial session to start.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+  <!-- ==================== NAV ==================== -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" aria-label="Tennis Coaching — home">
+        <svg class="nav-logo-svg" viewBox="0 0 198 82" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <text class="logo-tennis" x="12" y="52"
+            font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif"
+            font-style="italic" font-weight="700" font-size="52"
+            letter-spacing="-0.02em">Tennis</text>
+          <rect class="logo-rule"        x="12" y="57" width="174" height="1.5"/>
+          <rect class="logo-rule-accent" x="12" y="57" width="42"  height="1.5"/>
+          <text class="logo-coaching" x="13" y="74"
+            font-family="'DM Sans', system-ui, -apple-system, sans-serif"
+            font-weight="300" font-size="11.5"
+            letter-spacing="0.3em">COACHING</text>
+        </svg>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Sessions</a></li>
+        <li><a href="#why-tennis">Why Tennis</a></li>
+        <li><a href="#contact" class="nav-cta-link">Book a Trial</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="mobileMenu">
+      <ul>
+        <li><a href="#services">Sessions</a></li>
+        <li><a href="#why-tennis">Why Tennis</a></li>
+        <li><a href="#contact">Book a Trial</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+
+    <!-- Court line decoration -->
+    <div class="hero-court" aria-hidden="true">
+      <svg viewBox="0 0 520 680" preserveAspectRatio="xMaxYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="60" y="60" width="400" height="560" stroke="#1B3929" stroke-width="1.5" opacity="0.07"/>
+        <line x1="60"  y1="340" x2="460" y2="340" stroke="#B85030" stroke-width="1.5" stroke-dasharray="7 5" opacity="0.12"/>
+        <line x1="130" y1="60"  x2="130" y2="620" stroke="#1B3929" stroke-width="1"   opacity="0.05"/>
+        <line x1="390" y1="60"  x2="390" y2="620" stroke="#1B3929" stroke-width="1"   opacity="0.05"/>
+        <line x1="130" y1="225" x2="390" y2="225" stroke="#1B3929" stroke-width="1"   opacity="0.05"/>
+        <line x1="130" y1="455" x2="390" y2="455" stroke="#1B3929" stroke-width="1"   opacity="0.05"/>
+        <line x1="260" y1="225" x2="260" y2="455" stroke="#1B3929" stroke-width="1"   opacity="0.05"/>
+      </svg>
+    </div>
+
+    <!-- Floating tennis ball -->
+    <div class="hero-ball" aria-hidden="true">
+      <svg viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="110" cy="110" r="100" stroke="#D4B234" stroke-width="1" opacity="0.18"/>
+        <circle cx="110" cy="110" r="82"  fill="#D4B234" opacity="0.05"/>
+        <path d="M 22,110 C 55,55  165,55  198,110" stroke="#D4B234" stroke-width="1.5" opacity="0.22" fill="none"/>
+        <path d="M 22,110 C 55,165 165,165 198,110" stroke="#D4B234" stroke-width="1.5" opacity="0.22" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <!-- P0-4: location in eyebrow -->
+        <p class="hero-eyebrow" data-reveal data-delay="100">Tennis Coaching &middot; Singapore</p>
+        <h1 class="hero-headline" data-reveal data-delay="250">
+          Most kids do not pick up sport because no one made them feel like they belonged there!
+        </h1>
+        <p class="hero-sub" data-reveal data-delay="450">
+          I've coached children who came to their first session gripping a racket like a weapon and left it feeling like a tool. That shift — from uncertain to capable — is what I show up for. This isn't a programme. It's a proper introduction to the game.
+        </p>
+        <!-- P1-1: free trial confirmed in CTA -->
+        <div class="hero-actions" data-reveal data-delay="620">
+          <a href="#contact" class="btn btn-primary">Book a Free Trial</a>
+          <a href="#services" class="btn btn-outline">See Sessions &rarr;</a>
+        </div>
+        <p class="hero-trial-note" data-reveal data-delay="750">First session complimentary. No commitment beyond that.</p>
+
+        <!-- P0-1: coach identity — REPLACE name, credentials, and swap SVG for a real photo -->
+        <div class="coach-byline" data-reveal data-delay="850">
+          <div class="coach-avatar" aria-hidden="true">
+            <!-- Replace this SVG with: <img src="photo.jpg" alt="Coach [Your Name]" width="40" height="40"> -->
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="20" fill="#1A3828" opacity="0.1"/>
+              <circle cx="20" cy="14" r="6"  fill="#1A3828" opacity="0.22"/>
+              <path d="M 5,38 Q 5,27 20,27 Q 35,27 35,38" fill="#1A3828" opacity="0.22"/>
+            </svg>
+          </div>
+          <div class="coach-byline-text">
+            <!-- REPLACE: your name and credentials below -->
+            <p class="coach-byline-name">Coach [Your Name]</p>
+            <p class="coach-byline-cred">ITF Certified &middot; [X] years coaching &middot; Singapore</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-scroll-cue" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-track"><div class="scroll-dot"></div></div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">What We Offer</span>
+        <h2 class="section-title">Sessions built for where<br>you actually are.</h2>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Kids column -->
+        <div class="services-col" data-reveal data-delay="0">
+          <div class="services-col-head">
+            <span class="col-label col-label--kids">For Kids</span>
+            <span class="col-meta">Ages 5 and up</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-num">01</span>
+            <div class="service-body">
+              <h3 class="service-title">Foundation Sessions</h3>
+              <!-- P1-2: "We" → "I" -->
+              <p class="service-desc">I start where it matters — footwork, grip, and reading the court. Not rallying endlessly, but building the instincts that make the rest click. Beginners welcome.</p>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <span class="service-num">02</span>
+            <div class="service-body">
+              <h3 class="service-title">Small Group Classes</h3>
+              <p class="service-desc">Two to four kids per session. Small enough that every child gets attention. Big enough that they learn to play <em>with</em> someone, not just at them. And so the social confidence builds alongside the skill.</p>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <span class="service-num">03</span>
+            <div class="service-body">
+              <h3 class="service-title">Holiday Intensives</h3>
+              <p class="service-desc">Five days. Real progress. School holidays are the best time to lock in the fundamentals — when there's space to focus, and the pressure of the term is off.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="services-divider" aria-hidden="true"></div>
+
+        <!-- Adults column -->
+        <div class="services-col" data-reveal data-delay="120">
+          <div class="services-col-head">
+            <span class="col-label col-label--adults">For Beginners</span>
+            <span class="col-meta">Adult beginners</span>
+          </div>
+
+          <div class="service-card">
+            <span class="service-num">04</span>
+            <div class="service-body">
+              <h3 class="service-title">Beginner Foundations</h3>
+              <!-- P1-2: "we" → "I" -->
+              <p class="service-desc">You've watched the game. Maybe you've picked up a racket and felt like you were embarrassing yourself. This is where I fix the basics — properly, without rushing you through them.</p>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <span class="service-num">05</span>
+            <div class="service-body">
+              <h3 class="service-title">Structured Progression Tracks</h3>
+              <p class="service-desc">Four to six weeks, one skill building on the last. You'll know where you are in the process at every stage. And you'll notice the difference before the track ends.</p>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <span class="service-num">06</span>
+            <div class="service-body">
+              <h3 class="service-title">One-on-One Sessions</h3>
+              <p class="service-desc">For those who want the full focus of a coach without the noise of a group. One hour. No distractions. The fastest way to get things right.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIAL (P1-3) ==================== -->
+  <!-- REPLACE: swap quote and attribution with a real parent quote when available -->
+  <section class="testimonial-strip">
+    <div class="container">
+      <blockquote class="testimonial-quote" data-reveal>
+        <p>"After three sessions, my daughter started asking when her next class was. She'd never done that with any other activity."</p>
+        <cite>Parent &middot; Singapore, 2025</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ==================== WHY TENNIS ==================== -->
+  <section class="why-tennis" id="why-tennis">
+    <div class="wt-grid-bg" aria-hidden="true"></div>
+    <div class="container">
+
+      <div class="why-header" data-reveal>
+        <span class="section-tag section-tag--light">Why Tennis</span>
+        <h2 class="section-title section-title--light">More than a sport.<br>A foundation.</h2>
+        <p class="why-intro">Tennis teaches things that can't be taught in a classroom — and most sports don't teach them this way either.</p>
+      </div>
+
+      <div class="benefits-list">
+
+        <div class="benefit-item" data-reveal data-delay="0">
+          <span class="benefit-num">01</span>
+          <div class="benefit-body">
+            <h3 class="benefit-title">Coordination that transfers.</h3>
+            <p class="benefit-desc">Tennis develops hand-eye coordination, footwork, and spatial awareness together — not in isolation. Kids trained in these movements carry them into every other sport. The physical literacy compounds.</p>
+          </div>
+        </div>
+
+        <div class="benefit-item" data-reveal data-delay="80">
+          <span class="benefit-num">02</span>
+          <div class="benefit-body">
+            <h3 class="benefit-title">Decision-making under pressure.</h3>
+            <p class="benefit-desc">Every point requires a rapid read: position, pace, placement. There's no teammate to defer to. Over time, kids who play tennis develop sharper instincts for quick, accurate decisions. On court and off it.</p>
+          </div>
+        </div>
+
+        <div class="benefit-item" data-reveal data-delay="160">
+          <span class="benefit-num">03</span>
+          <div class="benefit-body">
+            <h3 class="benefit-title">Losing, handled properly.</h3>
+            <p class="benefit-desc">Tennis involves a lot of failure — points dropped, sets lost, bad days. But the structure of the game means you're always two points from a turn. Kids who play it long enough stop dreading failure. They learn to work through it instead.</p>
+          </div>
+        </div>
+
+        <div class="benefit-item" data-reveal data-delay="240">
+          <span class="benefit-num">04</span>
+          <div class="benefit-body">
+            <h3 class="benefit-title">Individual confidence.</h3>
+            <p class="benefit-desc">No team to absorb the pressure. You win because you played well. You lose because you didn't. That clarity — uncomfortable at first — produces a particular kind of self-assurance. It is earned, not given.</p>
+          </div>
+        </div>
+
+        <div class="benefit-item" data-reveal data-delay="320">
+          <span class="benefit-num">05</span>
+          <div class="benefit-body">
+            <h3 class="benefit-title">Foundation for physical development.</h3>
+            <p class="benefit-desc">Balance, agility, reaction speed. Tennis builds all of it early. Whatever your child wants to do physically as they grow, this is one of the best starting points they can have.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA BAND ==================== -->
+  <section class="cta-band">
+    <div class="cta-deco" aria-hidden="true">
+      <div class="cta-ring cta-ring--1"></div>
+      <div class="cta-ring cta-ring--2"></div>
+      <div class="cta-seam cta-seam--a"></div>
+      <div class="cta-seam cta-seam--b"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content" data-reveal>
+        <!-- P1-1: confirm free, P1-2: "we" → "I" -->
+        <h2 class="cta-headline">Come try a session.<br>No commitment, no package.</h2>
+        <p class="cta-body">Your first session is complimentary. See how your child takes to it. If it clicks, I'll take it from there. If it doesn't, nothing lost. That's the offer.</p>
+        <a href="#contact" class="btn btn-light">Book a Free Trial</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-layout">
+
+        <div class="contact-info" data-reveal>
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">One message.<br>That's how it starts.</h2>
+          <!-- P1-2: "we'll" → "I'll" -->
+          <p class="contact-body">Drop your details and I'll arrange a trial session. No packages pushed at you — just a straightforward conversation about whether this is the right fit.</p>
+
+          <!-- P0-2: placeholder removed. P0-3: real contact paths. P0-4: location. -->
+          <!-- REPLACE: update WhatsApp number, email, and neighbourhood below -->
+          <div class="contact-reach">
+            <a href="https://wa.me/6591234567" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 2.106.547 4.083 1.503 5.8L.057 23.997l6.354-1.421A11.935 11.935 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.874 0-3.634-.493-5.157-1.351l-.368-.219-3.806.851.905-3.705-.239-.378A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+              </svg>
+              WhatsApp me
+            </a>
+            <a href="mailto:YOUR_EMAIL@DOMAIN.COM" class="contact-email-link">or email directly</a>
+          </div>
+
+          <div class="contact-location">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+              <circle cx="12" cy="9" r="2.5"/>
+            </svg>
+            <!-- REPLACE: add your neighbourhood and court name -->
+            <span>Singapore &middot; [Your Neighbourhood / Court]</span>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap" data-reveal data-delay="150">
+          <!-- P0-3: REPLACE action URL with FormSpree endpoint — sign up free at formspree.io, e.g. action="https://formspree.io/f/abcdefgh" -->
+          <form class="contact-form" id="contactForm" action="https://formspree.io/f/REPLACE_WITH_YOUR_ID" method="POST" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="f-name" class="form-label">Your Name</label>
+                <input type="text" id="f-name" name="name" class="form-input" placeholder="First and last name" required>
+              </div>
+              <div class="form-field">
+                <label for="f-email" class="form-label">Email Address</label>
+                <input type="email" id="f-email" name="email" class="form-input" placeholder="your@email.com" required>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="f-phone" class="form-label">Phone <span class="form-optional">(optional)</span></label>
+              <input type="tel" id="f-phone" name="phone" class="form-input" placeholder="+65 9123 4567">
+            </div>
+
+            <div class="form-field">
+              <span class="form-label">Session Type</span>
+              <div class="radio-group">
+                <label class="radio-opt">
+                  <input type="radio" name="session_type" value="kids" checked>
+                  <span class="radio-dot"></span>
+                  <span class="radio-text">For my child</span>
+                </label>
+                <label class="radio-opt">
+                  <input type="radio" name="session_type" value="adult">
+                  <span class="radio-dot"></span>
+                  <span class="radio-text">For myself (adult beginner)</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="f-msg" class="form-label">Anything else? <span class="form-optional">(optional)</span></label>
+              <textarea id="f-msg" name="message" class="form-input form-textarea" placeholder="Age of child, previous experience, preferred days…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn--full">Send Message</button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <svg viewBox="0 0 24 24" fill="none" class="success-icon">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M7.5 12l3 3 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <!-- P1-2: "We'll" → "I'll", add response time expectation -->
+            <p>Message sent. I'll be in touch within 24 hours.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-mark">TC</span>
+          <span class="footer-name">Tennis Coaching</span>
+        </div>
+        <p class="footer-tagline">Professional coaching for kids and beginners.</p>
+        <!-- P0-4: location in footer — REPLACE neighbourhood -->
+        <p class="footer-location">Singapore &middot; [Your Neighbourhood]</p>
+        <p class="footer-legal">&copy; 2026 Tennis Coaching. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CHAT WIDGET ==================== -->
+  <div class="cw" id="cw" aria-live="polite">
+
+    <!-- Toggle button -->
+    <button class="cw-toggle" id="cwToggle" aria-label="Open chat assistant" aria-expanded="false">
+      <span class="cw-toggle-label">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+        Ask me anything
+      </span>
+      <span class="cw-toggle-close" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </span>
+    </button>
+
+    <!-- Chat panel -->
+    <div class="cw-panel" id="cwPanel" aria-hidden="true">
+      <div class="cw-header">
+        <div class="cw-header-avatar">TC</div>
+        <div>
+          <p class="cw-header-name">Tennis Coach</p>
+          <p class="cw-header-sub">Ask me anything about sessions</p>
+        </div>
+      </div>
+
+      <div class="cw-messages" id="cwMessages">
+        <div class="cw-msg cw-msg--bot">
+          <p>Most questions parents have, I've heard before. Ask me about sessions, what to expect in the first class, or who this is for.</p>
+        </div>
+      </div>
+
+      <div class="cw-typing" id="cwTyping" aria-label="Coach is typing">
+        <span></span><span></span><span></span>
+      </div>
+
+      <div class="cw-footer">
+        <input
+          type="text"
+          id="cwInput"
+          class="cw-input"
+          placeholder="Type a message…"
+          autocomplete="off"
+          aria-label="Your message"
+          maxlength="400"
+        >
+        <button class="cw-send" id="cwSend" aria-label="Send message" disabled>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- ==================== END CHAT WIDGET ==================== -->
+
+  <script>
+    // ── Smooth scroll ──────────────────────────────────────────
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (!target) return;
+        e.preventDefault();
+        const offset = document.getElementById('mainNav').offsetHeight;
+        window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - offset, behavior: 'smooth' });
+        closeMobile();
+      });
+    });
+
+    // ── Nav on scroll ──────────────────────────────────────────
+    const nav = document.getElementById('mainNav');
+    const updateNav = () => nav.classList.toggle('nav--scrolled', window.scrollY > 50);
+    window.addEventListener('scroll', updateNav, { passive: true });
+    updateNav();
+
+    // ── Mobile menu ────────────────────────────────────────────
+    const burger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    let menuOpen = false;
+
+    function openMobile() {
+      menuOpen = true;
+      burger.classList.add('is-open');
+      mobileMenu.classList.add('is-open');
+      burger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobile() {
+      menuOpen = false;
+      burger.classList.remove('is-open');
+      mobileMenu.classList.remove('is-open');
+      burger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+    burger.addEventListener('click', () => menuOpen ? closeMobile() : openMobile());
+
+    // ── Scroll reveal ──────────────────────────────────────────
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const delay = parseInt(entry.target.dataset.delay || 0);
+        setTimeout(() => entry.target.classList.add('is-revealed'), delay);
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('[data-reveal]').forEach(el => revealObserver.observe(el));
+
+    // ── Scroll cue fade ────────────────────────────────────────
+    const scrollCue = document.querySelector('.hero-scroll-cue');
+    window.addEventListener('scroll', () => {
+      if (scrollCue) scrollCue.style.opacity = window.scrollY > 80 ? '0' : '1';
+    }, { passive: true });
+
+    // ── Contact form ───────────────────────────────────────────
+    const form = document.getElementById('contactForm');
+    const success = document.getElementById('formSuccess');
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const name  = form.querySelector('[name="name"]').value.trim();
+      const email = form.querySelector('[name="email"]').value.trim();
+
+      // Inline validation
+      let valid = true;
+      form.querySelectorAll('[required]').forEach(input => {
+        const empty = !input.value.trim();
+        input.classList.toggle('input-error', empty);
+        if (empty) {
+          valid = false;
+          input.addEventListener('input', () => input.classList.remove('input-error'), { once: true });
+        }
+      });
+      if (!valid) return;
+
+      // Submit success (frontend only — backend to be wired later)
+      form.style.transition = 'opacity 0.3s';
+      form.style.opacity    = '0';
+      setTimeout(() => {
+        form.style.display = 'none';
+        success.classList.add('is-visible');
+      }, 300);
+    });
+
+    // ── Chat Widget ───────────────────────────────────────────
+    (function () {
+      const widget     = document.getElementById('cw');
+      const toggle     = document.getElementById('cwToggle');
+      const panel      = document.getElementById('cwPanel');
+      const messages   = document.getElementById('cwMessages');
+      const input      = document.getElementById('cwInput');
+      const sendBtn    = document.getElementById('cwSend');
+      const typing     = document.getElementById('cwTyping');
+
+      let isOpen       = false;
+      let isWaiting    = false;
+      const history    = [];   // persists across open/close cycles
+      let collectedData = {};  // structured intake data, updated on each response
+
+      // ── Helpers ──
+      function scrollBottom() {
+        messages.scrollTop = messages.scrollHeight;
+      }
+
+      function addMessage(role, text) {
+        const div = document.createElement('div');
+        div.className = 'cw-msg cw-msg--' + (role === 'user' ? 'user' : 'bot');
+        const p = document.createElement('p');
+        p.textContent = text;
+        div.appendChild(p);
+        messages.appendChild(div);
+        scrollBottom();
+      }
+
+      function setWaiting(state) {
+        isWaiting          = state;
+        input.disabled     = state;
+        sendBtn.disabled   = state || input.value.trim() === '';
+        typing.style.display = state ? 'flex' : 'none';
+        if (state) scrollBottom();
+      }
+
+      // ── Toggle open / close ──
+      function openWidget() {
+        isOpen = true;
+        panel.classList.add('cw-panel--open');
+        panel.setAttribute('aria-hidden', 'false');
+        toggle.setAttribute('aria-expanded', 'true');
+        toggle.classList.add('cw-toggle--open');
+        scrollBottom();
+        setTimeout(() => input.focus(), 80);
+      }
+
+      function closeWidget() {
+        isOpen = false;
+        panel.classList.remove('cw-panel--open');
+        panel.setAttribute('aria-hidden', 'true');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.classList.remove('cw-toggle--open');
+      }
+
+      toggle.addEventListener('click', () => isOpen ? closeWidget() : openWidget());
+
+      // ── Send ──
+      async function sendMessage() {
+        const text = input.value.trim();
+        if (!text || isWaiting) return;
+
+        addMessage('user', text);
+        history.push({ role: 'user', content: text });
+        input.value = '';
+        sendBtn.disabled = true;
+        setWaiting(true);
+
+        try {
+          const res = await fetch('/api/chat', {
+            method:  'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body:    JSON.stringify({ messages: history })
+          });
+
+          const data = await res.json();
+
+          if (!res.ok) throw new Error(data.error || 'Request failed');
+
+          const reply = data.reply;
+          history.push({ role: 'assistant', content: reply });
+          addMessage('bot', reply);
+
+          // Update structured intake data on every response
+          if (data.collected) collectedData = data.collected;
+
+          // Intake complete — lock the widget and fire the proposal endpoint
+          if (data.intakeComplete) {
+            input.disabled     = true;
+            input.placeholder  = 'Conversation complete.';
+            sendBtn.disabled   = true;
+
+            fetch('/api/generate-proposal', {
+              method:  'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body:    JSON.stringify({ messages: history, collected: collectedData })
+            }).catch(() => {}); // fire-and-forget — failure is non-critical
+          }
+
+        } catch (err) {
+          addMessage('bot', "Something went wrong on my end. I'd suggest reaching out directly — send a WhatsApp message or use the contact form on this page.");
+        } finally {
+          setWaiting(false);
+          if (!input.disabled) input.focus();
+        }
+      }
+
+      // ── Send button state follows input ──
+      input.addEventListener('input', () => {
+        sendBtn.disabled = isWaiting || input.value.trim() === '';
+      });
+
+      // ── Keyboard: Enter to send ──
+      input.addEventListener('keydown', e => {
+        if (e.key === 'Enter' && !e.shiftKey) {
+          e.preventDefault();
+          sendMessage();
+        }
+      });
+
+      sendBtn.addEventListener('click', sendMessage);
+    })();
+  </script>
+</body>
+</html>
